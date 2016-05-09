@@ -1,7 +1,7 @@
 Welcome to the Time-off-calendar wiki!
 
 Date	Percentage of Work Force Off
-Friday, January 1, 2016	100
+	100
 Saturday, January 2, 2016	100
 Sunday, January 3, 2016	100
 Monday, January 4, 2016	5
